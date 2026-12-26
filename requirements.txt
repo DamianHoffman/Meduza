@@ -1,0 +1,5 @@
+# Jedna zewnętrzna zależność: SDK Anthropic. To ono robi właściwą robotę
+# (pętla funkcji, ponowienia, obsługa zapytań do Claude API). Flask, requests
+# i python-dotenv zastąpiła biblioteka standardowa, powód jest na początku
+# pliku app.py.
+anthropic>=0.40.0
